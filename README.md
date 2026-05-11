@@ -175,4 +175,3 @@ https://hub.docker.com/u/mirabeldaniel
  “Reliable systems are built intentionally not accidentally.”
 
 ⭐ If you find my work interesting, feel free to explore my repositories or connect with me.  
-#danielMimi-tech
